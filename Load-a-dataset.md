@@ -14,8 +14,8 @@ in visualizing only the spots under the tissue with their correct position
 You can load/remove/open datasets in the ST Viewer trough the "Datasets" windows. 
 To display the "Datasets" window:
 
-1.- Click on the tab "Views"
-2.- Click on the tab "Datasets" 
+1. Click on the tab "Views"
+2. Click on the tab "Datasets" 
 
 You should see a windows like this: 
 
