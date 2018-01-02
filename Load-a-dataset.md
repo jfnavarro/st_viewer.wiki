@@ -48,8 +48,49 @@ that will be used to normalize the counts of each spot prior visualization.
 Both files should look like this:
 
 XxY 0.2
+
 XxY 0.5
+
+...
 
 Where XxY corresponds to the spot and 0.x corresponds to the factor or spike-in. 
 
-In order to facilitate the loading of datasets, you can use two  
+In order to facilitate the loading of datasets, you can use two options:
+* Open Folder
+* Load Meta File
+
+- Open Folder will let choose a folder (the ST datasets files should be inside the folder) 
+and then the ST Viewer will try to automatically load all the files. You may also
+include a file in the folder called "info.json" that can contain information. The file
+should look like this: 
+
+{
+	"name": "test",
+	"tissue": "test_tissue",
+	"species": "test_species",
+	"comments": "test_comments"
+}
+
+- Load Meta File will let you choose a JSON file containing all the necessary
+information to load a dataset. The file should look like this:
+
+{
+        "name": "test",
+        "tissue": "test_tissue",
+        "species": "test_species",
+        "comments": "test_comments",
+	"data": "/Users/josefernandeznavarro/test_dataset/stdata.tsv",
+	"image": "/Users/josefernandeznavarro/test_dataset/image.jpg",
+	"aligment": "/Users/josefernandeznavarro/test_dataset/alignment.txt",
+	"coordinates": "",
+	"spike_ins": "",
+	"size_factors": ""
+}
+
+We recommend to create a meta-file for each dataset for easy loading. 
+
+Once the necessary files of the dataset are loaded you can click "Ok" and if
+all the files are correct and nothing is missing the dataset will no be visible
+in the "Datasets windows". 
+
+[[images/datasets_view2.png]]
