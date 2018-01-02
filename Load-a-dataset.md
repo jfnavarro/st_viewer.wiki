@@ -12,19 +12,19 @@ the boundaries of the array (*)
 Note that the spot coordinates file is not needed if you are not interested
 in visualizing only the spots under the tissue with their correct position (**)
 
-You can load/remove/open datasets in the ST Viewer trough the "Datasets" windows. 
-To display the "Datasets" window:
+You can load/remove/open datasets in the ST Viewer trough the "Datasets" window. 
+To show the "Datasets" window:
 
 1. Click on the tab "Views"
 2. Click on the tab "Datasets" 
 
-You should see a windows like this: 
+You should see a window like this: 
 
 [[images/datasets_view.png]]
 
-In order to load a dataset click on the icon with the down arrow ([[images/down_arrow.png]])
+In order to load a dataset click on the icon with the arrow pointing down ([[images/down_arrow.png]])
 
-The following window will display:
+The following window will show:
 
 [[images/datasets_load.png]]
 
@@ -89,7 +89,7 @@ information to load a dataset. The file should look like this:
 We recommend to create a meta-file for each dataset for easy loading. 
 
 Once the necessary files of the dataset are loaded you can click "Ok" and if
-all the files are correct and nothing is missing the dataset will no be visible
+all the files are correct and nothing is missing the dataset will now be visible
 in the "Datasets windows". 
 
 [[images/datasets_view2.png]]
