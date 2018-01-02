@@ -6,12 +6,11 @@ in order to interact with it. A ST dataset consist of:
 - A 3x3 alignment matrix (generated with the ST Spot detector)*
 - A spot coordinates file (generated with the ST Spot detector)**
 
+Note that the alignment file is not needed if the HE image is cropped to
+the boundaries of the array (*)
 
-* Note that the alignment file is not needed if the HE image is cropped to
-the boundaries of the array
-
-** Note that the spot coordinates file is not needed if you are not interested
-in visualizing only the spots under the tissue with their correct position
+Note that the spot coordinates file is not needed if you are not interested
+in visualizing only the spots under the tissue with their correct position (**)
 
 You can load/remove/open datasets in the ST Viewer trough the "Datasets" windows. 
 To display the "Datasets" window:
@@ -59,21 +58,21 @@ In order to facilitate the loading of datasets, you can use two options:
 * Open Folder
 * Load Meta File
 
-- Open Folder will let choose a folder (the ST datasets files should be inside the folder) 
+Open Folder will let choose a folder (the ST datasets files should be inside the folder) 
 and then the ST Viewer will try to automatically load all the files. You may also
 include a file in the folder called "info.json" that can contain information. The file
 should look like this: 
-
+```
 {
 	"name": "test",
 	"tissue": "test_tissue",
 	"species": "test_species",
 	"comments": "test_comments"
 }
-
-- Load Meta File will let you choose a JSON file containing all the necessary
+```
+Load Meta File will let you choose a JSON file containing all the necessary
 information to load a dataset. The file should look like this:
-
+```
 {
         "name": "test",
         "tissue": "test_tissue",
@@ -86,7 +85,7 @@ information to load a dataset. The file should look like this:
 	"spike_ins": "",
 	"size_factors": ""
 }
-
+```
 We recommend to create a meta-file for each dataset for easy loading. 
 
 Once the necessary files of the dataset are loaded you can click "Ok" and if
