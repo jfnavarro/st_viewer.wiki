@@ -17,10 +17,15 @@ To show genes you must use the "Genes" panel
 [[images/genes.png]]
 
 The Genes panel will contain all the genes present in the dataset.
-The buttons () and () will let you select and deselect all the genes.
-The buttons () and () will let you show and hide all the selected genes. 
-The button () will let you change the color of the selected genes.
+
+The buttons ([[images/genes_select.png]]) and ([[images/genes_deselect.png]]) will let you select and deselect all the genes.
+
+The buttons ([[images/genes_show.png]]) and ([[images/genes_hide.png]]) will let you show and hide all the selected genes. 
+
+The button ([[images/genes_color.png]]) will let you change the color of the selected genes.
+
 The search box will let you search for genes by name. 
+
 The columns in the Genes panel have different meaning:
 1. "Show" will have a tick if the gene is being shown
 2. "Gene" will have the gene name
