@@ -8,6 +8,7 @@ in order to interact with it. A ST dataset consist of:
 
 * Note that the alignment file is not needed if the HE image is cropped to
 the boundaries of the array
+
 ** Note that the spot coordinates file is not needed if you are not interested
 in visualizing only the spots under the tissue with their correct position
 
@@ -21,3 +22,7 @@ You should see a windows like this:
 
 [[images/datasets_view.png]]
 
+In order to load a dataset click on the icon with the down arrow ([[images/down_arrow.png]])
+The following window will display:
+
+[[images/datasets_load.png]]
