@@ -19,5 +19,5 @@ To display the "Datasets" window:
 
 You should see a windows like this: 
 
-
+[[images/datasets_view.png]]
 
