@@ -6,6 +6,7 @@ in order to interact with it. A ST dataset consist of:
 - A 3x3 alignment matrix (generated with the ST Spot detector)*
 - A spot coordinates file (generated with the ST Spot detector)**
 
+
 * Note that the alignment file is not needed if the HE image is cropped to
 the boundaries of the array
 
@@ -23,6 +24,10 @@ You should see a windows like this:
 [[images/datasets_view.png]]
 
 In order to load a dataset click on the icon with the down arrow ([[images/down_arrow.png]])
+
 The following window will display:
 
 [[images/datasets_load.png]]
+
+Here you need to type a name for the dataset and load the required
+HE image and TSV matrix of counts. 
