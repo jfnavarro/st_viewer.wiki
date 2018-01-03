@@ -1,8 +1,8 @@
-The visual settings panel allows to chose how the data is plotted. 
+The visualization settings panel allows to define how the data is plotted. 
 
 [[images/visual_settings.png]]
 
-Once genes are selected to be shown the way the data is presented 
+Once genes are selected to be shown, the way the data is presented 
 in the main view depends on the configuration defined in the visual settings. 
 
 1. The **Normalization** controls allow to normalize the data
