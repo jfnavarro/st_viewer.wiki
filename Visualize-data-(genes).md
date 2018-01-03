@@ -24,6 +24,8 @@ The buttons ([[images/genes_show.png]]) and ([[images/genes_hide.png]]) will let
 
 The button ([[images/genes_color.png]]) will let you change the color of the selected genes.
 
+You may also select genes individually and use right click to show/hide or change the color of individual genes.
+
 The search box will let you search for genes by name. 
 
 The columns in the Genes panel have different meaning:
