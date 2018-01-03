@@ -11,12 +11,10 @@ The empty while circles represent each spot where there is no data (genes) shown
 You can zoom in/out the main view with the mouse wheel and you can also
 also pan the main view by pressing the left click of the mouse. 
 
-Both the Genes and Spots panels are dockable which means that they can
-be docked in/out and also hidden. You can also show/hide them using
-in the tab "Views". 
+Both the *Genes* and *Spots* panels are dockable which means that they can
+be docked in/out and also hidden. You can also show/hide them using the tab "Views". 
 
-The main tool bar contains all the functionalities that one can
-do in a single ST dataset. 
+The main tool bar contains most of the functionalities that one can do in a single ST dataset. 
 
 [[images/main_toolbar.png]]
 
