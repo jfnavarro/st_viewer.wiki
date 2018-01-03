@@ -37,3 +37,9 @@ can be edit manually)
 
 You may sort the genes by any of the columns which can be very convenient, for instance
 to see what genes are being shown or what genes have the highest expression. 
+
+Here we can see an example of showing two genes. Doc2g in red and Penk in green both
+with an individual cut-off of 5. Note that in the spots where both genes are expressed
+the color is merged. 
+
+[[images/main_genes.png]]
