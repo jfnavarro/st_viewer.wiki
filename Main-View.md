@@ -20,19 +20,19 @@ do in a single ST dataset.
 
 [[images/main_toolbar.png]]
 
-1.- Simply zooms in the main view
-2.- Simply zooms out the main view
-3.- Rotates the main view 45 degrees to the right
-4.- Rotates the main view 45 degrees to the left
-5.- Inverts the main view
-6.- Shows the QC histogram window
-7.- Shows the spot clustering window
-8.- Enables the spot selection mode
-9.- Enables the lasso selection mode
-10.- Creates a selection
-11.- Selects spots by gene names
-12.- Saves the main view to an image
-13.- Prints the main view
-14.- Loads a list of spot colors
-15.- Loads a list of gene colors
-16.- Show/hide the visual settings panel 
+1. Simply zooms in the main view
+2. Simply zooms out the main view
+3. Rotates the main view 45 degrees to the right
+4. Rotates the main view 45 degrees to the left
+5. Inverts the main view
+6. Shows the QC histogram window
+7. Shows the spot clustering window
+8. Enables the spot selection mode
+9. Enables the lasso selection mode
+10. Creates a selection
+11. Selects spots by gene names
+12. Saves the main view to an image
+13. Prints the main view
+14. Loads a list of spot colors
+15. Loads a list of gene colors
+16. Show/hide the visual settings panel 
