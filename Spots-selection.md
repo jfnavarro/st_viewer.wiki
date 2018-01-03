@@ -22,3 +22,6 @@ to select:
     - Perform the spot classification with the desired settings
     - Use the scatter plot to select spots with a lasso selection tool (using the mouse's right click)
 
+An important feature is that selections made can be aggregated and/or subtracted. To aggregate selection simply keep CMD + SHIFT pressed and to subtract selections keep CMD + SHIFT + CTRL pressed. 
+
+Once a selection is made you can store it (Selections view) clicking on ([[images/store_selection.png]]) button in the main view. 
