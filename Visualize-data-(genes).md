@@ -1,16 +1,6 @@
 One of the most useful features of the ST Viewer is the ability to plot
 one or several genes in real time on top of the HE tissue image. In order
-to do that you must first open a dataset. The standard view
-of a opened dataset should look like this: 
-
-[[images/main.png]]
-
-There you can see on the left the "Genes" and "Spots" panels, on
-the top the tool bar with different buttons and in the middle the main
-window (where the tissue image and the data is shown). 
-
-The empty while circles represent each spot where there is no
-data (genes) shown. 
+to do that you must first open a dataset. 
 
 To show genes you must use the "Genes" panel 
 
@@ -23,6 +13,8 @@ The buttons ([[images/genes_select.png]]) and ([[images/genes_deselect.png]]) wi
 The buttons ([[images/genes_show.png]]) and ([[images/genes_hide.png]]) will let you show and hide all the selected genes. 
 
 The button ([[images/genes_color.png]]) will let you change the color of the selected genes.
+
+You may also select genes individually and use right click to show/hide or change the color of individual genes.
 
 The search box will let you search for genes by name. 
 
@@ -37,3 +29,9 @@ can be edit manually)
 
 You may sort the genes by any of the columns which can be very convenient, for instance
 to see what genes are being shown or what genes have the highest expression. 
+
+Here we can see an example of showing two genes. Doc2g in red and Penk in green both
+with an individual cut-off of 5. Note that in the spots where both genes are expressed
+the color is merged. 
+
+[[images/main_genes.png]]
