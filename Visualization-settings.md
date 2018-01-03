@@ -17,3 +17,11 @@ Here you can also enable/disable the spike-ins and size factors (if provided whe
 There should be one spike-in/size-factor for each spot and the expression of each gene in each spot will be
 divided by the factor. 
 
+2. The **Thresholds** controls allows to define different thresholds prior visualization
+    * Total Detected Genes (Per spot): Discards spots whose number of expressed genes is lower than the value defined
+    * Total Transcripts (Per spot): Discards spots whose total number of transcripts is lower than the value defined
+    * Transcripts (Per gene per spot): Discard genes whose number of transcripts in a specific spot is lower than the value defined
+    * Total Detected Spots (Per gene): Discards genes that are present in less spots than the number defined
+
+Here you can also also enable/disable the individual genes cut-off which is similar to the *Transcripts* threshold
+but can be applied to individual genes trough the "Genes" panel. 
