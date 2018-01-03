@@ -5,4 +5,4 @@ and visualize Spatial Transcriptomics (ST) datasets.
 Instructions on how to build and/or install the ST Viewer are present
 in its Githug page. 
 
-* [Load a dataset][https://github.com/jfnavarro/st_viewer/wiki/Load-a-dataset] 
+* [Load a dataset](https://github.com/jfnavarro/st_viewer/wiki/Load-a-dataset)
