@@ -18,7 +18,7 @@ for 1 selection, some for 2 and some for more than 2.
 [[images/selection_gene.png]]
 3. Shows the QC stats window of one selection
 4. Shows a scatter plot of the selection (genes and transcripts) colored by expression level
-[[images/selection_scattter.png]]
+[[images/selection_scatter.png]]
 5. Shows a PCA plot of multiple selections (each selection will have a different color in the scatter plot)
 [[images/pca.png]]
 6. Shows a correlation plot of two selections. The correlation will be computed for the accumulated gene counts
