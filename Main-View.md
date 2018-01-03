@@ -25,7 +25,7 @@ do in a single ST dataset.
 3. Rotates the main view 45 degrees to the right
 4. Rotates the main view 45 degrees to the left
 5. Inverts the main view
-6. Shows the QC histogram window
+6. Shows the QC stats window
 7. Shows the spot clustering window
 8. Enables the spot selection mode
 9. Enables the lasso selection mode
