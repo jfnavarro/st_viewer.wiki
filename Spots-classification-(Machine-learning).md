@@ -7,6 +7,8 @@ Basically, the spots (all the spots present in the dataset) will be assigned a c
 (similar color will represent similar expression patterns). The colors are computed
 by first doing a dimensionality reduction (t-SNE or PCA) and then clustering (KMeans or HClust)
 the dimensionality reduced coordinates to finally assign one color to each cluster. 
+The number of clusters needs to be defined but you can use get an estimation of this
+using the "Estimate" button.
 
 The Spot classification window allows to chose the dimensionality reduction algorithm
 and its settings, the normalization method, the clustering method and to define thresholds. 
