@@ -13,10 +13,14 @@ There are multiple features in the Selections view, some are only available
 for 1 selection, some for 2 and some for more than 2.
 
 1. Shows a table with the spots and their total count of one selection
+[[images/selection_spot.png]]
 2. Shows a table with the genes and their total count of one selection
+[[images/selection_gene.png]]
 3. Shows the QC stats window of one selection
 4. Shows a scatter plot of the selection (genes and transcripts) colored by expression level
-5. Shows a PCA plot of multiple selections (each selection will have a different color in the scatter plot) 
+[[images/selection_scattter.png]]
+5. Shows a PCA plot of multiple selections (each selection will have a different color in the scatter plot)
+[[images/pca.png]]
 6. Shows a correlation plot of two selections. The correlation will be computed for the accumulated gene counts
 and you may chose to use log scale or not. If you click on one dot in the correlation plot the gene corresponding
 to it will be shown in a box.
