@@ -10,7 +10,7 @@ to select:
         - Now you can use the left click (keep it pressed and release) to create rectangles where all the spots inside it will be selected
     * Lasso selection
         - First enable the selection mode by clicking ([[images/selection_button.png]])
-        - Enable the lasso selection mode by clicking (([[images/selection_lasso.png]])
+        - Enable the lasso selection mode by clicking ([[images/selection_lasso.png]])
         - Now you can use the left click (keep it pressed and release) to create any shape where all the spots inside it will be selected
 
 2. **Genes names selection**
@@ -26,3 +26,7 @@ to select:
 An important feature is that selections made can be aggregated and/or subtracted. To aggregate selection simply keep CMD + SHIFT pressed and to subtract selections keep CMD + SHIFT + CTRL pressed. 
 
 Once a selection is made you can store it (Selections view) clicking on ([[images/store_selection.png]]) button in the main view. 
+
+Here is an example of how it would look when some spots have been selected:
+
+[[images/main_view_selection.png]]
