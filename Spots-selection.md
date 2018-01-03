@@ -10,6 +10,7 @@ to select:
         - Now you can use the left click (keep it pressed and release) to create rectangles where all the spots inside it will be selected
     * Lasso selection
         - First enable the selection mode by clicking ([[images/selection_button.png]])
+        - Enable the lasso selection mode by clicking (([[images/selection_lasso.png]])
         - Now you can use the left click (keep it pressed and release) to create any shape where all the spots inside it will be selected
 
 2. **Genes names selection**
