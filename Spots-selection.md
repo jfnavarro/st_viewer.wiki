@@ -11,3 +11,14 @@ to select:
     * Lasso selection
         - First enable the selection mode by clicking ([[images/selection_button.png]])
         - Now you can use the left click (keep it pressed and release) to create any shape where all the spots inside it will be selected
+
+2. **Genes names selection**
+    - Click on the gene-search button ([[images/gene_search.png]]) in the main view
+    - Write a regular expression or a gene name in the search box and click OK
+    - All the spots where the gene/s given are expressed will be selected
+
+3. **Selection trough spot classification window**
+    - Click on the spot-classification button ([[images/spot_classification_button.png]]) in the main view
+    - Perform the spot classification with the desired settings
+    - Use the scatter plot to select spots with a lasso selection tool (using the mouse's right click)
+
