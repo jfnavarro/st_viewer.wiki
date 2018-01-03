@@ -6,3 +6,11 @@ Instructions on how to build and/or install the ST Viewer are present
 in its Githug page. 
 
 * [Load a dataset](https://github.com/jfnavarro/st_viewer/wiki/Load-a-dataset)
+* [Open a dataset](https://github.com/jfnavarro/st_viewer/wiki/Open-a-dataset)
+* [Main view](https://github.com/jfnavarro/st_viewer/wiki/Main-View)
+* [Visualization settings](https://github.com/jfnavarro/st_viewer/wiki/Visualization-settings)
+* [Visualize data](https://github.com/jfnavarro/st_viewer/wiki/Visualize-data-(genes))
+* [QC stats](https://github.com/jfnavarro/st_viewer/wiki/QC-Stats)
+* [Spots classification](https://github.com/jfnavarro/st_viewer/wiki/Spots-classification-(Machine-learning))
+* [Spots selection](https://github.com/jfnavarro/st_viewer/wiki/Spots-selection)
+* [Working with selections](https://github.com/jfnavarro/st_viewer/wiki/Working-with-selections)
