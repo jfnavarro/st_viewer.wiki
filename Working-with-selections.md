@@ -29,7 +29,7 @@ to it will be shown in a box.
     * Select two selections and click on the DEA button
     * Chose what normalization method to use (DESeq2 or SCRAN)
     * Chose the settings for the thresholds
-    * Chose a FDR value to define high confident genes
+    * Chose a FDR and log2 fold-change values to define high confident genes
     * Click on run (it may take some minutes...) 
 Once the DEA has completed the differently expressed genes will be shown in the table which you
 can sort and query. High confident genes will be labeled in red, if you click on one gene in the table
