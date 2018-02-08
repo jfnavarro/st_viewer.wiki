@@ -12,8 +12,8 @@ the boundaries of the array (*)
 Note that the spot coordinates file is not needed if you are not interested
 in visualizing only the spots under the tissue with their correct position (**)
 
-You can load/remove/open datasets in the ST Viewer trough the "Datasets" window. 
-To show the "Datasets" window:
+You can load/remove/open datasets in the ST Viewer trough the "Datasets" view. 
+To show the "Datasets" view:
 
 1. Click on the tab "Views"
 2. Click on the tab "Datasets" 
@@ -31,7 +31,7 @@ The following window will show:
 Here you need to type a name for the dataset and load the required
 HE image (Main Image) and TSV matrix of counts (ST Data File).
 You can optionally type in information such as "Species", "Tissue"
-and "Comments. You can also load a 3x3 alignment matrix compatible
+and "Comments". You can also load a 3x3 alignment matrix compatible
 with the output format of the ST Spot detector. The alignment matrix
 file should look like this:
 
@@ -58,9 +58,9 @@ In order to facilitate the loading of datasets, you can use two options:
 * Open Folder
 * Load Meta File
 
-Open Folder will let choose a folder (the ST datasets files should be inside the folder) 
+*Open Folder* will let you choose a folder (the ST datasets files should be inside the folder) 
 and then the ST Viewer will try to automatically load all the files. You may also
-include a file in the folder called "info.json" that can contain information. The file
+include a file in the folder called "info.json" that can contain certain information. The file
 should look like this: 
 ```
 {
@@ -70,7 +70,7 @@ should look like this:
 	"comments": "test_comments"
 }
 ```
-Load Meta File will let you choose a JSON file containing all the necessary
+*Load Meta* File will let you choose a JSON file containing all the necessary
 information to load a dataset. The file should look like this:
 ```
 {
@@ -90,6 +90,6 @@ We recommend to create a meta-file for each dataset for easy loading.
 
 Once the necessary files of the dataset are loaded you can click "Ok" and if
 all the files are correct and nothing is missing the dataset will now be visible
-in the "Datasets windows". 
+in the "Dataset" view. 
 
 [[images/datasets_view2.png]]
