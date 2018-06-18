@@ -31,6 +31,6 @@ The main tool bar contains most of the functionalities that one can do in a sing
 11. Selects spots by gene names
 12. Saves the main view to an image
 13. Prints the main view
-14. Loads a list of spot colors
-15. Loads a list of gene colors
+14. Loads a list of spot colors (tab delimited file, 1st column the spot and 2nd column the colour as an integer value)
+15. Loads a list of gene colors (tab delimited file, 1st column the gene and 2nd column the colour as an integer value)
 16. Show/hide the visual settings panel 
