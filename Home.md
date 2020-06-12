@@ -4,7 +4,8 @@ The ST Viewer is a multi-platform GUI that enables to interact with, analysise
 and visualize Spatial Transcriptomics (ST) datasets. 
 Instructions on how to build and/or install the ST Viewer are available at its Github page. 
 
-* [Load a dataset](https://github.com/jfnavarro/st_viewer/wiki/Load-a-dataset)
+* [Load a dataset 2D](https://github.com/jfnavarro/st_viewer/wiki/Load-a-dataset)
+* [Load a dataset 3D](https://github.com/jfnavarro/st_viewer/wiki/Load-a-dataset-3D)
 * [Open a dataset](https://github.com/jfnavarro/st_viewer/wiki/Open-a-dataset)
 * [Main view](https://github.com/jfnavarro/st_viewer/wiki/Main-View)
 * [Visualization settings](https://github.com/jfnavarro/st_viewer/wiki/Visualization-settings)
