@@ -24,10 +24,10 @@ You may also select genes individually and use right click to show/hide or chang
 The search box let you search for genes by name. 
 
 The columns in the Genes panel have different meaning:
-1. "Show" has a tick if the gene is being shown
-2. "Gene" has the gene name
-3. "#Count" has the total number of reads of that gene in all the spots
-4. "Color" has the color of gene
+1. "Show" shows a tick if the gene is being shown
+2. "Gene" shows the gene name
+3. "#Count" shows the total number of reads of that gene in all the spots
+4. "Color" shows the color of gene
 
 You may sort the genes by any of the columns which can be very convenient, for instance
 to see what genes are being shown or what genes have the highest expression. 

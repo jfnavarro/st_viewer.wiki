@@ -23,11 +23,11 @@ You may also select spots individually and use right click to show/hide or chang
 The search box let you search for spots by name. 
 
 The columns in the Spots panel have different meaning:
-1. "Show" has a tick if the spot is being shown
-2. "Spot" has the spot name
-3. "#Count" has the total number of reads of that spots in all the genes
-4. "Color" has the color of spot
-5. "Info" has extra info for the spot (for instance cluster number/name)
+1. "Show" shows a tick if the spot is being shown
+2. "Spot" shows the spot name
+3. "#Count" shows the total number of reads of that spots in all the genes
+4. "Color" shows the color of spot
+5. "Info" shows extra info for the spot (for instance cluster number/name)
 
 You may sort the genes by any of the columns which can be very convenient, for instance
 to see what genes are being shown or what genes have the highest expression. 
