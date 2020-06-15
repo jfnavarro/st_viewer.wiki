@@ -2,7 +2,12 @@ One of the most useful features of the ST Viewer is the ability to plot
 the expression of one or several genes in real time on top of the HE tissue image (2D)
 or without tissue image (3D). In order to do that you must first open a dataset. 
 
-To show genes you must use the "Genes" panel 
+Note that the genes will only be shown if the "Show spots" box is not checked
+in the "Visualization settings". Also, genes will only be shown in the spots that
+are visible (show). This a new feature that enables you to show genes in a subset
+of spots (for example a cluster) or all the spots. 
+
+To show genes you must use the "Genes" panel  
 
 [[images/genes.png]]
 
@@ -29,4 +34,7 @@ to see what genes are being shown or what genes have the highest expression.
 
 You may compute colors based on expression levels and/or use different normalization
 and filters (See [Visualization settings](https://github.com/jfnavarro/st_viewer/wiki/Visualization-settings))
+
+Note that a gene or genes will only be shown on the spots that are being shown and if the pass
+the filters and the visulization mode is not in "Show spots" mode (See [Visualization settings](https://github.com/jfnavarro/st_viewer/wiki/Visualization-settings)).
 

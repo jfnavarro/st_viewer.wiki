@@ -15,5 +15,5 @@ Instructions on how to build and/or install the ST Viewer are available at its G
 * [Spots classification](https://github.com/jfnavarro/st_viewer/wiki/Spots-classification-(Machine-learning))
 * [Spots selection](https://github.com/jfnavarro/st_viewer/wiki/Spots-selection)
 * [Working with selections](https://github.com/jfnavarro/st_viewer/wiki/Working-with-selections)
-* [User case 1 ST 2D](https://github.com/jfnavarro/st_viewer/wiki/user-case-one)
-* [User case 2 ST 3D](https://github.com/jfnavarro/st_viewer/wiki/user-case-two)
+* [User case 1 2D](https://github.com/jfnavarro/st_viewer/wiki/user-case-one)
+* [User case 2 3D](https://github.com/jfnavarro/st_viewer/wiki/user-case-two)

@@ -20,15 +20,15 @@ The main tool bar contains most of the functions available:
 
 1. Zoom in the main view
 2. Zoom out the main view
-3. Rotate the main view 45 degrees to the right
-4. Rotate the main view 45 degrees to the left
-5. Invert the main view
-6. Show the QC stats window
-7. Show the Spot clustering window
-8. Rubber band selection mode
-9. Lasso selection mode
-10. Create and store a selection
-11. Select spots by gene names
+3. Rotate the main view 45 degrees to the right (disabled in 3D mode)
+4. Rotate the main view 45 degrees to the left (disabled in 3D mode)
+5. Invert the main view (disabled in 3D mode)
+6. Show the QC stats window (disabled in 3D mode)
+7. Show the Spot clustering window (disabled in 3D mode)
+8. Rubber band selection mode (disabled in 3D mode)
+9. Lasso selection mode (disabled in 3D mode)
+10. Create and store a selection (disabled in 3D mode)
+11. Select spots by gene names (disabled in 3D mode)
 12. Save the main view to an image file
 13. Print the main view
 14. Load a list of spot colours (tab delimited file, 1st column the spot and 2nd column the colour as an integer value)

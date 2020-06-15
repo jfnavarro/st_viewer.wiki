@@ -1,5 +1,5 @@
-The visualization settings panel allows to define how the data is plotted. 
-This panel is only useful when visualizing genes and not spots colors. 
+The visualization settings panel defines how the data is plotted. 
+This panel is only useful when visualizing genes and not spots colors (i.e. clusters). 
 
 [[images/visual_settings.png]]
 
