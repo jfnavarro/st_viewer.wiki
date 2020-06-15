@@ -36,5 +36,5 @@ You may compute colors based on expression levels and/or use different normaliza
 and filters (See [Visualization settings](https://github.com/jfnavarro/st_viewer/wiki/Visualization-settings))
 
 Note that a gene or genes will only be shown on the spots that are being shown and if the pass
-the filters and the visulization mode is not in "Show spots" mode (See [Visualization settings](https://github.com/jfnavarro/st_viewer/wiki/Visualization-settings)).
+the filters and the visualization mode is not in "Show spots" mode (See [Visualization settings](https://github.com/jfnavarro/st_viewer/wiki/Visualization-settings)).
 

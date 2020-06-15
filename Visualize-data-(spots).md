@@ -29,7 +29,8 @@ The columns in the Spots panel have different meaning:
 4. "Color" shows the color of spot
 5. "Info" shows extra info for the spot (for instance cluster number/name)
 
-You may sort the genes by any of the columns which can be very convenient, for instance
-to see what genes are being shown or what genes have the highest expression. 
+You may sort the spots by any of the columns which can be very convenient, for instance
+to see what spots are being shown or what spots have the highest expression or to show/hide
+spots belonging to a specific cluster/group. 
 
 
