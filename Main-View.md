@@ -2,16 +2,16 @@ The main view (after having opened a dataset) should look like this:
 
 [[images/main.png]]
 
-There you can see on the left the "Genes" (1) and "Spots" (2) panels, on
-the top the tool bar (3) with different buttons and in the middle the main
-view (where the tissue image and the data is shown). 
+There you can see on the left the "Genes" (1), "Clusters" (2) and "Spots" (3) panels, on
+the top the "tool bar" (4) with different buttons and in the center the "main
+view" (where the tissue image and the data is shown). 
 
 No data is being shown in this example (only the tissue image). 
 
 You can zoom in/out the main view with the mouse wheel and you can also
 also pan the main view by pressing the left click of the mouse. 
 
-Both the *Genes* and *Spots* panels are dockable which means that they can
+The *Genes*, "Clusters" and *Spots* panels are dockable which means that they can
 be docked in/out and also hidden. You can also show/hide them using the tab "Views". 
 
 The main tool bar contains most of the functions available: 
