@@ -1,6 +1,6 @@
 The main view (after having opened a dataset) should look like this: 
 
-[[images/main.png =1200x800]]
+<img src="images/main.png" width="1280" height="665">
 
 There you can see on the left the "Genes" (1), "Clusters" (2) and "Spots" (3) panels, on
 the top the "tool bar" (4) with different buttons and in the center the "main
