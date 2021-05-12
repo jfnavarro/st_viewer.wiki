@@ -1,10 +1,8 @@
-Another useful feature of the ST Viewer is the possibility to show spot colors. This
-can be useful when clustering the spots 
-[Spots classification](https://github.com/jfnavarro/st_viewer/wiki/Spots-classification-(Machine-learning)) 
-or when loading spot clusters from a file. 
+Another useful feature of the ST Viewer is the possibility to control which
+spots are visible or not and even change their color manually. 
 
-Note that the spots will only be shown if the "Show spots" box is checked in the "Visualization settings".
-Otherwise only the shown genes (if any) will be shown.  
+Note that the spots will only be shown if the "Show spots" box is checked in 
+the "Visualization settings". Otherwise only the shown genes (if any) will be shown.  
 
 To show spots you must use the "Spots" panel  
 
@@ -27,7 +25,6 @@ The columns in the Spots panel have different meaning:
 2. "Spot" shows the spot name
 3. "#Count" shows the total number of reads of that spots in all the genes
 4. "Color" shows the color of spot
-5. "Info" shows extra info for the spot (for instance cluster number/name)
 
 You may sort the spots by any of the columns which can be very convenient, for instance
 to see what spots are being shown or what spots have the highest expression or to show/hide
